@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background-color: #050811;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #050811;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #111B30;
+    border-radius: 4px;
+    border: 2px solid #050811;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #00A19B;
+  }
+}
+
+@layer components {
+  .glass-card {
+    background: rgba(13, 20, 38, 0.45);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .glass-card-hover {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .glass-card-hover:hover {
+    background: rgba(13, 20, 38, 0.65);
+    border-color: rgba(0, 161, 155, 0.4);
+    box-shadow: 0 0 25px rgba(0, 161, 155, 0.15);
+  }
+
+  .text-glow {
+    text-shadow: 0 0 10px rgba(0, 161, 155, 0.5);
+  }
+
+  .text-glow-silver {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+  }
+
+  /* Parallax hero gradient */
+  .hero-gradient {
+    background: radial-gradient(circle at center, rgba(30, 64, 175, 0.15) 0%, rgba(5, 8, 17, 0.95) 75%);
+  }
+}
